@@ -24,7 +24,7 @@ export async function translate(
 		const responseText = await response.text()
 		const ele = document.createElement('html')
 		ele.innerHTML = responseText
-		text = ele.querySelector('body')?.innerText || 'Failed to find contents'
+		text = ele.querySelector('body')?.textContent || 'Failed to find contents'
 	}
 
 	// TODO: is PDF url
