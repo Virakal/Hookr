@@ -1,3 +1,5 @@
 [tools]
+arbitre = "latest"
 hk = "latest"
 node = { version = "26", postinstall = "npm install -g corepack", when = "always" }
+shellcheck = "latest"

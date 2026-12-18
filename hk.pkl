@@ -2,6 +2,7 @@ amends "hk:/Config.pkl"
 import "hk:/Builtins.pkl"
 
 steps {
+    ["arbitre"] = Builtins.arbitre
     ["biome"] = Builtins.biome
     ["tsc"] = Builtins.tsc
 }
