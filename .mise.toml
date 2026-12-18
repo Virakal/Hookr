@@ -1,8 +1,2 @@
-[settings]
-experimental = true
-
 [tools]
-node = "26"
-
-[hooks]
-postinstall = ["npm install -g corepack", "yarn"]
+node = { version = "26", postinstall = "npm install -g corepack", when = "always" }
