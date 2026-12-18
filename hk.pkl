@@ -1,0 +1,7 @@
+amends "hk:/Config.pkl"
+import "hk:/Builtins.pkl"
+
+steps {
+    ["biome"] = Builtins.biome
+    ["tsc"] = Builtins.tsc
+}
