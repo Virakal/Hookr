@@ -16,7 +16,7 @@
 	"devDependencies": {
 		"@biomejs/biome": "2.6.11",
 		"@solidjs/vite-plugin": "^3.0.1",
-		"@solidjs/web": "^2.0.5",
+		"@solidjs/web": "^2.0.6",
 		"typescript": "~7.1.2",
 		"vite": "^8.4.4"
 	},
